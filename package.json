@@ -1,16 +1,22 @@
 {
   "name": "oauth2-study-example",
   "version": "1.0.0",
-  "description": "",
+  "private": true,
+  "description": "OAuth2 Authorization Code Flow study example with Hono auth/resource servers and a Next.js OAuth2 client",
   "repository": {
     "type": "git",
     "url": "git@j5ik2o.github.com:j5ik2o/oauth2-study-example.git"
   },
   "license": "ISC",
-  "author": "",
-  "type": "commonjs",
-  "main": "index.js",
+  "type": "module",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
-  }
+    "dev": "pnpm -r --parallel dev",
+    "build": "pnpm -r build",
+    "test": "pnpm -r test",
+    "typecheck": "pnpm -r typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "packageManager": "pnpm@10.33.0"
 }
